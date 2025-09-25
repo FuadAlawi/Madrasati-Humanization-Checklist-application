@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madrasati Platform - Humanization Compliance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="color-scheme" content="dark light">
+</head>
+<body>
+    <!-- Sidebar Rail -->
+    <nav class="sidebar-rail" id="sidebarRail">
+        <div class="rail-header">
+            <button class="rail-toggle" id="railToggle" aria-label="Toggle sidebar">
+                <i class="ri-menu-3-line"></i>
+            </button>
+        </div>
+        
+        <div class="rail-items">
+            <button class="rail-item active" data-section="dashboard" aria-label="Dashboard">
+                <i class="ri-dashboard-3-line"></i>
+                <span class="rail-tooltip">Dashboard</span>
+            </button>
+            <button class="rail-item" data-section="islamic_values" aria-label="Islamic Values">
+                <i class="ri-star-line"></i>
+                <span class="rail-tooltip">Islamic Values</span>
+            </button>
+            <button class="rail-item" data-section="failure_ux" aria-label="Failure UX">
+                <i class="ri-error-warning-line"></i>
+                <span class="rail-tooltip">Failure UX</span>
+            </button>
+            <button class="rail-item" data-section="accessibility" aria-label="Accessibility">
+                <i class="ri-wheelchair-line"></i>
+                <span class="rail-tooltip">Accessibility</span>
+            </button>
+            <button class="rail-item" data-section="teacher_support" aria-label="Teacher Support">
+                <i class="ri-user-settings-line"></i>
+                <span class="rail-tooltip">Teacher Support</span>
+            </button>
+            <button class="rail-item" data-section="student_comm" aria-label="Student Communication">
+                <i class="ri-chat-3-line"></i>
+                <span class="rail-tooltip">Student Communication</span>
+            </button>
+            <button class="rail-item" data-section="cultural_context" aria-label="Cultural Context">
+                <i class="ri-community-line"></i>
+                <span class="rail-tooltip">Cultural Context</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Expanded Sidebar Drawer -->
+    <aside class="sidebar-drawer" id="sidebarDrawer">
+        <div class="drawer-header">
+            <div class="brand">
+                <div class="brand-icon">🇸🇦</div>
+                <div class="brand-text">
+                    <h2>Madrasati</h2>
+                    <span>Humanization Compliance</span>
+                </div>
+            </div>
+            <button class="drawer-close" id="drawerClose">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        
+        <nav class="drawer-nav">
+            <a href="#" class="drawer-item active" data-section="dashboard">
+                <i class="ri-dashboard-3-line"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="#" class="drawer-item" data-section="islamic_values">
+                <i class="ri-star-line"></i>
+                <span>Islamic Values Integration</span>
+            </a>
+            <a href="#" class="drawer-item" data-section="failure_ux">
+                <i class="ri-error-warning-line"></i>
+                <span>Failure UX</span>
+            </a>
+            <a href="#" class="drawer-item" data-section="accessibility">
+                <i class="ri-wheelchair-line"></i>
+                <span>Educational Accessibility</span>
+            </a>
+            <a href="#" class="drawer-item" data-section="teacher_support">
+                <i class="ri-user-settings-line"></i>
+                <span>Teacher Support Systems</span>
+            </a>
+            <a href="#" class="drawer-item" data-section="student_comm">
+                <i class="ri-chat-3-line"></i>
+                <span>Student Communication</span>
+            </a>
+            <a href="#" class="drawer-item" data-section="cultural_context">
+                <i class="ri-community-line"></i>
+                <span>Saudi Cultural Context</span>
+            </a>
+        </nav>
+        
+        <div class="drawer-footer">
+            <div class="assessment-meta">
+                <div class="meta-item">
+                    <span class="meta-label">Assessment ID</span>
+                    <span class="meta-value">MRS-2025-001</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Date</span>
+                    <span class="meta-value">Sep 25, 2025</span>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Command Bar -->
+        <header class="command-bar">
+            <div class="command-left">
+                <nav class="breadcrumb">
+                    <span class="breadcrumb-item">Madrasati</span>
+                    <i class="ri-arrow-right-s-line"></i>
+                    <span class="breadcrumb-item current" id="currentBreadcrumb">Dashboard</span>
+                </nav>
+            </div>
+            
+            <div class="command-center">
+                <div class="search-container">
+                    <i class="ri-search-line"></i>
+                    <input type="text" placeholder="Search requirements..." class="search-input" id="searchInput">
+                </div>
+            </div>
+            
+            <div class="command-right">
+                <button class="command-btn" id="exportBtn" aria-label="Export report">
+                    <i class="ri-download-2-line"></i>
+                </button>
+                <button class="command-btn" id="themeToggle" aria-label="Toggle theme">
+                    <i class="ri-sun-line"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Content Container -->
+        <div class="content-container">
+            <!-- Dashboard Section -->
+            <section class="content-section active" id="dashboard-section">
+                <div class="section-header">
+                    <h1>Assessment Overview</h1>
+                    <p class="section-subtitle">Ensuring Human-Centered Reliability Design for Saudi Education</p>
+                </div>
+                
+                <div class="metrics-grid">
+                    <div class="metric-card primary">
+                        <div class="metric-icon">
+                            <i class="ri-pie-chart-line"></i>
+                        </div>
+                        <div class="metric-content">
+                            <div class="metric-value" id="overallCompliance">0%</div>
+                            <div class="metric-label">Overall Compliance</div>
+                        </div>
+                        <div class="metric-progress">
+                            <div class="progress-ring">
+                                <svg width="60" height="60">
+                                    <circle cx="30" cy="30" r="25" fill="none" stroke="currentColor" stroke-width="4" opacity="0.1"/>
+                                    <circle cx="30" cy="30" r="25" fill="none" stroke="url(#gradient)" stroke-width="4" stroke-linecap="round" 
+                                            stroke-dasharray="157" stroke-dashoffset="157" class="progress-circle" id="overallProgressCircle"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="metric-card critical">
+                        <div class="metric-icon">
+                            <i class="ri-alert-line"></i>
+                        </div>
+                        <div class="metric-content">
+                            <div class="metric-value" id="criticalIssues">0</div>
+                            <div class="metric-label">Critical Issues</div>
+                        </div>
+                    </div>
+                    
+                    <div class="metric-card">
+                        <div class="metric-icon">
+                            <i class="ri-checkbox-circle-line"></i>
+                        </div>
+                        <div class="metric-content">
+                            <div class="metric-value" id="completedCategories">0/6</div>
+                            <div class="metric-label">Categories Complete</div>
+                        </div>
+                    </div>
+                    
+                    <div class="metric-card">
+                        <div class="metric-icon">
+                            <i class="ri-list-check-3"></i>
+                        </div>
+                        <div class="metric-content">
+                            <div class="metric-value" id="totalRequirements">30</div>
+                            <div class="metric-label">Total Requirements</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-overview">
+                    <h2>Category Progress</h2>
+                    <div class="category-grid" id="categoryGrid">
+                        <!-- Categories will be populated by JavaScript -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Assessment Sections -->
+            <div id="assessmentSections">
+                <!-- Dynamic sections will be inserted here -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Floating Action Button -->
+    <div class="fab-container">
+        <button class="fab" id="fab" aria-label="Quick actions">
+            <i class="ri-add-line"></i>
+        </button>
+        <div class="fab-menu" id="fabMenu">
+            <button class="fab-action" data-action="save" aria-label="Save assessment">
+                <i class="ri-save-line"></i>
+                <span>Save</span>
+            </button>
+            <button class="fab-action" data-action="export" aria-label="Export report">
+                <i class="ri-download-2-line"></i>
+                <span>Export</span>
+            </button>
+            <button class="fab-action" data-action="share" aria-label="Share assessment">
+                <i class="ri-share-line"></i>
+                <span>Share</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Modal for Report -->
+    <div class="modal-overlay hidden" id="reportModal">
+        <div class="modal-container">
+            <header class="modal-header">
+                <h3>Compliance Report</h3>
+                <button class="modal-close" id="closeModal" aria-label="Close modal">
+                    <i class="ri-close-line"></i>
+                </button>
+            </header>
+            <div class="modal-body" id="reportContent">
+                <!-- Report content will be generated here -->
+            </div>
+            <footer class="modal-footer">
+                <button class="btn btn-secondary" id="printReport">
+                    <i class="ri-printer-line"></i>
+                    Print Report
+                </button>
+                <button class="btn btn-primary" id="downloadReport">
+                    <i class="ri-download-2-line"></i>
+                    Download PDF
+                </button>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toastContainer">
+        <!-- Toasts will be dynamically inserted here -->
+    </div>
+
+    <!-- SVG Definitions -->
+    <svg style="display: none;">
+        <defs>
+            <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#6366f1;stop-opacity:1" />
+            </linearGradient>
+        </defs>
+    </svg>
+
+    <script src="app.js"></script>
+</body>
+</html>
